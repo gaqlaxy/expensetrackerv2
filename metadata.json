@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Nesavaruvi Expense Tracker",
+  "description": "A visually stunning, mobile-friendly expense tracker with Firebase authentication and data storage.",
+  "requestFramePermissions": []
+}
